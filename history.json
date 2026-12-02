@@ -1,11 +1,6 @@
 {
-  "selfHits": 37,
+  "selfHits": 38,
   "days": [
-    {
-      "date": "2026-11-02",
-      "views": 41,
-      "followers": 4
-    },
     {
       "date": "2026-11-03",
       "views": 40,
@@ -149,6 +144,11 @@
     {
       "date": "2026-12-01",
       "views": 17,
+      "followers": 3
+    },
+    {
+      "date": "2026-12-02",
+      "views": 16,
       "followers": 3
     }
   ]
